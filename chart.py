@@ -11,4 +11,5 @@ with open("hours.csv") as file:
 
 plt.bar(days, hours)
 plt.title("Study hours")
+plt.savefig("chart.png")
 plt.show()
